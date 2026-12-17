@@ -46,7 +46,7 @@ export const hero = {
       ['Class', 'Full-stack / Cloud'],
       ['Base', 'Manila, PH · GMT+8'],
       ['Uptime', '5+ years'],
-      ['Cert', 'CCNA · TOPCIT L4'],
+      ['Cert', 'CCNA · TOPCIT L3'],
       ['Mode', 'Remote'],
     ],
   },
@@ -115,20 +115,13 @@ export const contracts = {
     },
     {
       company: 'Stack Education Technologies',
-      years: '2022–23',
+      years: '2024–25',
       title: 'Software Developer',
       summary: 'Worked on school management software covering registrar, onboarding, library and cashier.',
       bullets: [
         'Refactored 20+ fragmented microservices into a maintainable architecture',
         'Built reports that combine student and payment data from several databases',
       ],
-    },
-    {
-      company: 'The Bored Guys Inside Solutions',
-      years: '2021',
-      title: 'Full-Stack Developer',
-      summary: 'Started and built Empire Core, a SaaS platform for warehousing, product catalogs and analytics.',
-      bullets: ['Built with NestJS and React', 'Replaced legacy WinForms reports with drag-and-drop reporting'],
     },
   ],
 };
@@ -147,8 +140,8 @@ export const loadout = {
     { category: 'Ops', items: ['IaC', 'CI/CD', 'Docker', 'Linux', 'Networking', 'Monitoring', 'PCI readiness'] },
   ],
   education: [
-    { title: 'BS Information Technology', detail: 'Univ. of the Immaculate Conception, Davao · 2021 · GPA 3.5' },
-    { title: 'TOPCIT Level 4', detail: 'Test of Practical Competency in IT' },
+    { title: 'BS Information Technology', detail: 'Univ. of the Immaculate Conception, Davao · 2023 · GPA 3.5' },
+    { title: 'TOPCIT Level 3', detail: 'Test of Practical Competency in IT' },
     { title: 'Cisco CCNA', detail: 'Cisco Certified Network Associate' },
   ],
   sideOps: {
