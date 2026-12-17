@@ -146,8 +146,8 @@ export const loadout = {
   ],
   sideOps: {
     label: '// Side ops',
-    // **bold** segments are rendered as <strong>
-    text: 'I also build mobile apps. **Chair Yoga for All** (SwiftUI) is live on the App Store. Others include **Farm Connect** (Flutter, Supabase), **FitFrail** (React Native) and **CricCoach AI** (Flutter, computer vision).',
+    // **bold** segments are rendered as <strong>; [text](https://…) as links
+    text: 'I also build products on the side. [**RustFi**](https://bludvikk.github.io/rustfi/) (Rust) is coin-operated PisoWiFi vending software for the Orange Pi One, sold to shop owners. **Chair Yoga for All** (SwiftUI) is live on the App Store. Other apps include **Farm Connect** (Flutter, Supabase), **FitFrail** (React Native) and **CricCoach AI** (Flutter, computer vision).',
   },
 };
 

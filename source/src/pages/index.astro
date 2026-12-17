@@ -15,7 +15,8 @@ const ogImage = new URL('og.png', site.url).href;
 
 // Turn **bold** segments into <strong>
 const bold = (s: string) =>
-  s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]!).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]!).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[(.+?)\]\((https:\/\/[^)\s"]+)\)/g, '<a href="$2">$1</a>');
 ---
 <!doctype html>
 <html lang="en">
